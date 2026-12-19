@@ -29,6 +29,5 @@ I build **efficient AI infrastructure** — from optimized GPU clusters to fast 
 - CICD for AI systems (GitHub Actions → AKS)
 
 ### 🌐 Find Me Online  
-🌍 **rohankataria.com**  
 🤗 **huggingface.co/imrohankataria**  
 📸 **instagram.com/byrohankataria**
